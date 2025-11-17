@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89c6a50cda414724cb80f57e42eebaa1, type: 3}
+  m_Name: DefaultArenaConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaConfig
+  minWidth: 12
+  horizontalPadding: 2
+  wallHeight: 8
+  wallThickness: 0.5
+  floorY: 0
+  topKillZoneOffset: 6
+  bottomKillZoneOffset: 8
+  killZoneThickness: 1
+  hazardsPerEncounter: 2
+  platformsPerEncounter: 1
+  spawnHorizontalRange: 4
+  spawnHeightRange: {x: 1, y: 4}
+  drawGizmos: 1
+  arenaBoundsColor: {r: 0.3, g: 0.8, b: 1, a: 0.25}
